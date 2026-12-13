@@ -1,0 +1,3 @@
+Computer networks rely on protocols like TCP and HTTP to transmit packets reliably across routers.
+DNS translates human-readable domain names into IP addresses before a browser establishes a connection.
+Latency and packet loss directly affect web application performance and user experience.

@@ -1,0 +1,3 @@
+Digital system design uses hardware description languages like Verilog to model combinational and sequential logic.
+Flip-flops store state across clock cycles while multiplexers route signals based on control inputs.
+Synthesis tools compile Verilog modules into gate-level netlists for FPGA deployment.

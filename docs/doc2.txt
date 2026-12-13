@@ -1,0 +1,1 @@
+Java hash maps provide fast lookup times for indexing and caching data.

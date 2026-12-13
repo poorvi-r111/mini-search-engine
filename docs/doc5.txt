@@ -1,0 +1,3 @@
+Hash tables achieve constant-time average lookup by mapping keys to bucket indices using a hash function.
+When two keys hash to the same index, collision resolution strategies like chaining or open addressing keep lookups fast.
+Inverted indexes use hash maps under the hood to map vocabulary terms to postings lists.

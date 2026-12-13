@@ -1,0 +1,1 @@
+Search engines use an inverted index to map words to documents quickly.

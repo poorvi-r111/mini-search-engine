@@ -1,0 +1,1 @@
+TF-IDF ranks search results by weighing rare words higher than common words.
